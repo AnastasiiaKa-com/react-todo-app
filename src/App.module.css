@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AT:wght@100;200;300;400&display=swap');
+
+:root {
+  --primary-gradient: linear-gradient(135deg, #667eea, #764ba2);
+  --text-muted: rgba(255, 255, 255, 0.6);
+}
+
+.container {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 25px;
+  border-radius: 16px;
+  background: var(--primary-gradient);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  font-family: 'Playwrite AT', "Segoe UI", sans-serif;
+  color: white;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.inputContainer {
+  display: flex;
+  gap: 10px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.addButton {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #e8e7ec;
+  color: rgb(54, 48, 48);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.addButton:hover {
+  background: #5e68cf;
+  transform: scale(1.05);
+}
+
+.empty {
+  margin-top: 15px;
+  opacity: 0.7;
+  text-align: left;
+}
+
+.list {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.listItem {
+  background: rgba(255,255,255,0.15);
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  transition: 0.2s;
+}
+
+.listItem:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.taskContainer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  flex: 1;
+  min-width: 0;
+}
+
+.text {
+  word-break: break-word;
+  overflow-wrap: break-word;
+  max-width: 240px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: var(--text-muted);
+
+  word-break: break-word;
+  overflow-wrap: break-word;
+  max-width: 240px;
+}
+
+.checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+
+  width: 18px;
+  height: 18px;
+
+  border: 2px solid white;
+  border-radius: 4px;
+
+  background-color: transparent;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+  transition: 0.2s;
+}
+
+.checkbox:hover {
+  border-color: #ffffffcc;
+}
+
+.checkbox:checked {
+  background-color: white;
+  border-color: white;
+}
+
+.checkbox:checked::after {
+  content: "";
+  width: 5px;
+  height: 9px;
+  border: solid #764ba2;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.deleteButton {
+  background: #6e67c0;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: rgb(26, 26, 26);
+  cursor: pointer;
+  transition: 0.2s;
+  flex-shrink: 0;
+}
+
+.deleteButton:hover {
+  background: #e6e4e4;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 12px;
+  opacity: 0.8;
+}

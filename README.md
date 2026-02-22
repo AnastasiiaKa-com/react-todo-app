@@ -1,7 +1,4 @@
-Рус, [22.02.2026 18:36]
-"homepage": "https://AnastasiiaKa-com.github.io/react-weather-app",
 
-Рус, [22.02.2026 18:42]
 # React Todo App
 
 Minimal and clean task management application built with React, TypeScript and Vite.
